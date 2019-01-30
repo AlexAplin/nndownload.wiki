@@ -17,6 +17,7 @@ Flash video (.flv), available as low quality .mp4 on HTML5 player with DMC or le
 
 Flash video (.swf), available as converted .mp4 on HTML5 player on HTML5 player with DMC or legacy URL
 * https://www.nicovideo.jp/watch/nm4809023
+* https://www.nicovideo.jp/watch/nm15215791
 
 Official channel upload with non-standard user, not available with DMC
 * https://www.nicovideo.jp/watch/so22958427
@@ -24,3 +25,9 @@ Official channel upload with non-standard user, not available with DMC
 Titles with typically illegal path characters 
 * https://www.nicovideo.jp/watch/sm33004336
 * https://www.nicovideo.jp/watch/sm33307637
+
+`size_low` is `0`
+* http://ext.nicovideo.jp/api/getthumbinfo/nm2829323
+
+`size_high` and `size_low` are `1`
+* http://ext.nicovideo.jp/api/getthumbinfo/sm34475386
