@@ -19,6 +19,9 @@ Flash video (.swf), available as converted .mp4 on HTML5 player on HTML5 player 
 * https://www.nicovideo.jp/watch/nm4809023
 * https://www.nicovideo.jp/watch/nm15215791
 
+Flash video (.swf), not available on HTML5 player
+*https://www.nicovideo.jp/watch/nm5142117
+
 Official channel upload with non-standard user, not available with DMC
 * https://www.nicovideo.jp/watch/so22958427
 
