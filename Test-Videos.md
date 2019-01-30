@@ -11,7 +11,7 @@ Flash video (.flv), not available on HTML5 player
 * https://www.nicovideo.jp/watch/nm11960162
 
 Flash video (.flv), available as low quality .mp4 on HTML5 player with DMC or legacy URL
-* https://nicovideo.jp/watch/sm1715919
+* https://www.nicovideo.jp/watch/sm1715919
 * https://www.nicovideo.jp/watch/sm1097445
 * https://www.nicovideo.jp/watch/sm500873
 
@@ -22,5 +22,5 @@ Official channel upload with non-standard user, not available with DMC
 * https://www.nicovideo.jp/watch/so22958427
 
 Titles with typically illegal path characters 
-* http://www.nicovideo.jp/watch/sm33004336
-* http://www.nicovideo.jp/watch/sm33307637
+* https://www.nicovideo.jp/watch/sm33004336
+* https://www.nicovideo.jp/watch/sm33307637
