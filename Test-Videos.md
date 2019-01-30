@@ -15,7 +15,7 @@ Flash video (.flv), available as low quality .mp4 on HTML5 player with DMC or le
 * https://www.nicovideo.jp/watch/sm1097445
 * https://www.nicovideo.jp/watch/sm500873
 
-Flash video (.swf), available as converted .mp4 on HTML5 player on HTML5 player with DMC or legacy URL
+Flash video (.swf), available as converted .mp4 on HTML5 player with DMC or legacy URL
 * https://www.nicovideo.jp/watch/nm4809023
 * https://www.nicovideo.jp/watch/nm15215791
 
