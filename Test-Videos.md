@@ -7,7 +7,7 @@ DMC .mp4, uploaded after beta rollout of HTML5 player (~2016-10-27), still avail
 Legacy .mp4, uploaded before beta rollout of HTML5 player, not available with DMC
 * https://www.nicovideo.jp/watch/sm23862638
 
-Flash video (.flv), previously not available on HTML5 player but now converted for HTML5 player
+Flash video (.flv), previously not available on HTML5 player but now converted
 * https://www.nicovideo.jp/watch/nm11960162
 
 Flash video (.flv), available as low quality .mp4 on HTML5 player with DMC or legacy URL
@@ -19,7 +19,7 @@ Flash video (.swf), available as converted .mp4 on HTML5 player with DMC or lega
 * https://www.nicovideo.jp/watch/nm4809023
 * https://www.nicovideo.jp/watch/nm15215791
 
-Flash video (.swf), previously not available on HTML5 player but now converted for HTML5 player
+Flash video (.swf), previously not available on HTML5 player but now converted
 * https://www.nicovideo.jp/watch/nm5142117
 
 Official channel upload with non-standard user, not available with DMC
