@@ -12,7 +12,7 @@
 
 * http(s)://ch.nicovideo.jp/asd-fgh
 * http(s)://ch.nicovideo.jp/ch264446
-*  https://ch.nicovideo.jp/tsukasashi2525ch
+* http(s)://ch.nicovideo.jp/tsukasashi2525ch
 
 * http(s)://seiga.nicovideo.jp/watch/mg123456
 * http(s)://seiga.nicovideo.jp/comic/12345
