@@ -1,5 +1,4 @@
 * https://www.nicovideo.jp/user/20360636/video
-* https://www.nicovideo.jp/user/20360636/video/
 * https://www.nicovideo.jp/user/20360636/mylist
 * https://www.nicovideo.jp/user/4845576/mylist/7894586
 * https://www.nicovideo.jp/watch/sm9
