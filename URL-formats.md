@@ -18,6 +18,8 @@
 * https://ch.nicovideo.jp/tsukasashi2525ch
 * https://ch.nicovideo.jp/tsukasashi2525ch/video
 * https://ch.nicovideo.jp/tsukasashi2525ch/live
+* https://ch.nicovideo.jp/tsukasashi2525ch/blomaga
+* https://ch.nicovideo.jp/tsukasashi2525ch/blomaga/ar1860958
 * https://seiga.nicovideo.jp/watch/mg123456
 * https://seiga.nicovideo.jp/comic/12345
 * https://seiga.nicovideo.jp/seiga/im12345
