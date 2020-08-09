@@ -1,20 +1,26 @@
-* http(s)://(www.)nicovideo.jp/watch/sm9
-* http(s)://(www.)nicovideo.jp/watch/123456789
-* http(s)://(sp.)nicovideo.jp/watch/sm9
-* http(s)://(sp.)nicovideo.jp/watch/123456789
-* http(s)://nico.ms/sm9
-
-* http(s)://(www.)nicovideo.jp/mylist/123456789
-* http(s)://(www.)nicovideo.jp/user/123456789
-
-* http(s)://live(0-9).nicovideo.jp/watch/lv325235
-* http(s)://cas.nicovideo.jp/watch/lv325235
-
-* http(s)://ch.nicovideo.jp/asd-fgh
-* http(s)://ch.nicovideo.jp/ch264446
-* http(s)://ch.nicovideo.jp/tsukasashi2525ch
-
-* http(s)://seiga.nicovideo.jp/watch/mg123456
-* http(s)://seiga.nicovideo.jp/comic/12345
-* http(s)://seiga.nicovideo.jp/seiga/im12345
-* http(s)://seiga.nicovideo.jp/user/illust/123456
+* https://www.nicovideo.jp/user/20360636/video
+* https://www.nicovideo.jp/user/20360636/video/
+* https://www.nicovideo.jp/user/20360636/mylist
+* https://www.nicovideo.jp/user/4845576/mylist/7894586
+* https://www.nicovideo.jp/watch/sm9
+* https://www.nicovideo.jp/watch/123456789
+* https://sp.nicovideo.jp/watch/sm9
+* https://sp.nicovideo.jp/watch/123456789
+* https://nico.ms/sm9/
+* https://www.nicovideo.jp/mylist/123456789
+* https://www.nicovideo.jp/user/123456789
+* https://live.nicovideo.jp/watch/lv325235
+* https://live.nicovideo.jp/gate/lv320173911
+* https://cas.nicovideo.jp/watch/lv325235
+* https://ch.nicovideo.jp/asd-fgh
+* https://ch.nicovideo.jp/chiryu
+* https://ch.nicovideo.jp/chiryu/
+* https://ch.nicovideo.jp/ch264446
+* https://ch.nicovideo.jp/tsukasashi2525ch
+* https://ch.nicovideo.jp/tsukasashi2525ch/video
+* https://ch.nicovideo.jp/tsukasashi2525ch/live
+* https://seiga.nicovideo.jp/watch/mg123456
+* https://seiga.nicovideo.jp/comic/12345
+* https://seiga.nicovideo.jp/seiga/im12345
+* https://seiga.nicovideo.jp/user/illust/123456
+* https://seiga.nicovideo.jp/user/manga/15483033
