@@ -17,3 +17,4 @@
 * http(s)://seiga.nicovideo.jp/watch/mg123456
 * http(s)://seiga.nicovideo.jp/comic/12345
 * http(s)://seiga.nicovideo.jp/seiga/im12345
+* http(s)://seiga.nicovideo.jp/user/illust/123456
