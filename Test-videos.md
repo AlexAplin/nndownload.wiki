@@ -1,5 +1,7 @@
 @TODO: Create proper tests
 
+**As of 2021, all videos should be available exclusively with DMC.**
+
 DMC .mp4, uploaded after beta rollout of HTML5 player (~2016-10-27), still available with legacy URL
 * https://www.nicovideo.jp/watch/sm30700278
 * https://www.nicovideo.jp/watch/sm34475386
