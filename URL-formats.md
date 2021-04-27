@@ -26,3 +26,4 @@
 * https://seiga.nicovideo.jp/user/illust/123456
 * https://seiga.nicovideo.jp/user/manga/15483033
 * https://seiga.nicovideo.jp/manga/list?user_id=15483033
+* https://seiga.nicovideo.jp/illust/list?user_id=15483033
