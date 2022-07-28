@@ -2,7 +2,7 @@
    * [How to install the native client](https://add0n.com/external-application-button.html#faq7)
    * [Why does it need admin privileges?](https://add0n.com/external-application-button.html#faq6)
 
-No guarantee of support, testing, or security is provided for these scripts and they are only provided as a convenience to users.
+No guarantee of support, testing, or security is made for these scripts and they are only provided as a convenience to users.
 
 ## Batch file
 
