@@ -23,7 +23,7 @@ Save links to file:
 ```bat
 @echo off
 
-REM Replace EmptyFile.txt with the file name that you want.
+REM Replace links.txt with your desired file name
 REM %~dp0 is the path of the bat file folder change as needed
 if not exist "%~dp0links.txt" (copy NUL "%~dp0links.txt")
 echo %1 >> "%~dp0links.txt"
@@ -59,7 +59,7 @@ var shortcut_download_queue = ['a', 's', 'd'] /* same as ['A', 'B', 'C'], valid 
 // Constants
 const regex = new RegExp("https?://(((ch|sp|www|seiga|live|cas)\.)((nicovideo\.jp/)(watch|mylist|user\/illust|user\/manga|user|comic|seiga|gate|article|channel|manga|illust))/|(nico\.ms)/)([a-zA-Z0-9-]+?)");
 const alias = {
-"": 0,
+  "": 0,
   "": 1,
   "": 2,
   "CANCEL": 3,
@@ -325,23 +325,23 @@ function handleKeyPress(evt) {
   keys[keyCode] = isKeyDown;
 
   if(isKeyDown && type == "D" && shortcut_delete_queue.map(i => keys[i]).every(Boolean)){
- localStorage.setItem("nndownload-queue", Array());
+    localStorage.setItem("nndownload-queue", Array());
   }  
 
   if(isKeyDown && shortcut_download_queue.map(i => keys[i]).every(Boolean)){
-console.log(Object.values(vis["data"]).join('\n'));
-var blob = new Blob([Object.values(vis["data"]).join('\n')], {type: "text/plain;charset=utf-8"});
-saveAs(blob, name_file_to_download);
-Object.values(keys).map(x => false)
-if(clear_queue){localStorage.setItem("nndownload-queue", Array());}
+    console.log(Object.values(vis["data"]).join('\n'));
+    var blob = new Blob([Object.values(vis["data"]).join('\n')], {type: "text/plain;charset=utf-8"});
+    saveAs(blob, name_file_to_download);
+    Object.values(keys).map(x => false)
+    if(clear_queue){localStorage.setItem("nndownload-queue", Array());}
   }
   
   if(isKeyDown && shortcut_in_use.map(i => keys[i]).every(Boolean) && regex.test(window.location.href)){
-vis["data"][Object.keys(vis["data"]).length] = window.location.href;
-localStorage.setItem("nndownload-queue", JSON.stringify(vis));
-console.log(vis["data"]);
-console.log(JSON.stringify(vis));
-if(close_tab){window.close();}
+    vis["data"][Object.keys(vis["data"]).length] = window.location.href;
+    localStorage.setItem("nndownload-queue", JSON.stringify(vis));
+    console.log(vis["data"]);
+    console.log(JSON.stringify(vis));
+    if(close_tab){window.close();}
   }
 };
 
@@ -361,7 +361,6 @@ shortcut_download_queue = shortcut_download_queue.map(function(e) {
 var sto = localStorage.getItem("nndownload-queue") ? localStorage.getItem("nndownload-queue") : '{"data":{}}';
 var vis = JSON.parse(sto);
 vis["data"] = !vis["data"] ? Array() : vis["data"];
-
 
 window.addEventListener("keyup", handleKeyPress);
 window.addEventListener("keydown", handleKeyPress);
