@@ -1,6 +1,6 @@
 @TODO: Create proper tests
 
-~~**As of 2021, all videos should be available exclusively with DMC.**~~
+~~As of 2021, all videos should be available exclusively with DMC.~~
 As of August 2024 with the site's relaunch, DMC has been deprecated and all videos are served with AWS.
 
 DMC .mp4, uploaded after beta rollout of HTML5 player (~2016-10-27), still available with legacy URL
